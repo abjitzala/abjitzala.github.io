@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deferred Shading | Abhijit Zala</title>
+  <meta name="description" content="Deferred shading with three G-buffers, supporting up to 2,000 local lights at 60 FPS.">
+  <link rel="canonical" href="https://abjitzala.github.io/deferred-shading.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abhijit Zala">
+  <meta property="og:title" content="Deferred Shading | Abhijit Zala">
+  <meta property="og:description" content="Deferred shading with three G-buffers, supporting up to 2,000 local lights at 60 FPS.">
+  <meta property="og:url" content="https://abjitzala.github.io/deferred-shading.html">
+  <meta property="og:image" content="https://abjitzala.github.io/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <header class="site-header">
+    <a class="site-name" href="index.html">Abhijit Zala</a>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Projects</a>
+      <a href="Abhijit_Zala_Resume.pdf">Resume</a>
+      <a href="mailto:abhijeetzala81@gmail.com">Contact</a>
+    </nav>
+  </header>
+  <main id="top" class="project-page">
+    <article>
+      <h1>Deferred Shading</h1>
+      <p class="tech">Independent project | C++, Direct3D 11, ImGui <span class="year">2023</span></p>
+      <div class="text">
+        <p>Implemented deferred shading with three G-buffers (position, normal and diffuse), supporting up to 2,000 local lights at 60 FPS. The scene shown uses 100 local lights and 1 global light.</p>
+        <p>Full-screen views of each G-buffer were added for debugging, and the final output shows the G-buffers in an ImGui window.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/deferred-shading/01.webp" alt="Final render lit by many local lights" width="1600" height="904" loading="lazy" decoding="async"><figcaption>Final render lit by many local lights</figcaption></figure>
+        <figure><img src="img/deferred-shading/02.webp" alt="G-buffer: diffuse" width="1600" height="903" loading="lazy" decoding="async"><figcaption>G-buffer: diffuse</figcaption></figure>
+        <figure><img src="img/deferred-shading/03.webp" alt="G-buffer: normals" width="1600" height="903" loading="lazy" decoding="async"><figcaption>G-buffer: normals</figcaption></figure>
+        <figure><img src="img/deferred-shading/04.webp" alt="G-buffer: positions" width="1600" height="903" loading="lazy" decoding="async"><figcaption>G-buffer: positions</figcaption></figure>
+        <figure><img src="img/deferred-shading/05.webp" alt="Final output with the G-buffers in an ImGui window" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Final output with the G-buffers in an ImGui window</figcaption></figure>
+      </div>
+    </article>
+    <section class="more" aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+      <div class="grid">
+      <a class="card" href="real-time-ray-tracing-vulkan.html">
+        <span class="thumb"><img src="img/thumbs/real-time-ray-tracing-vulkan.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Real-Time Ray Tracing (Vulkan) <span class="year">2022</span></span>
+        </span>
+      </a>
+      <a class="card" href="bmgwcisiazif-2d-zombie-shooter.html">
+        <span class="thumb"><img src="img/thumbs/bmgwcisiazif-2d-zombie-shooter.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Bike Mechanic Gone Wrong (2D Zombie Survival) <span class="year">2022</span></span>
+        </span>
+      </a>
+      <a class="card" href="inverse-kinematics.html">
+        <span class="thumb"><img src="img/thumbs/inverse-kinematics.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Inverse Kinematics <span class="year">2022</span></span>
+        </span>
+      </a>
+      </div>
+      <p class="back"><a href="index.html#projects">&larr; All projects</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Abhijit Zala</span>
+    <a href="#top">&uarr; Back to top</a>
+  </footer>
+</body>
+</html>

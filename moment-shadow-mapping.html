@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moment Shadow Mapping | Abhijit Zala</title>
+  <meta name="description" content="Soft shadows with moment shadow mapping and a compute-shader Gaussian blur.">
+  <link rel="canonical" href="https://abjitzala.github.io/moment-shadow-mapping.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abhijit Zala">
+  <meta property="og:title" content="Moment Shadow Mapping | Abhijit Zala">
+  <meta property="og:description" content="Soft shadows with moment shadow mapping and a compute-shader Gaussian blur.">
+  <meta property="og:url" content="https://abjitzala.github.io/moment-shadow-mapping.html">
+  <meta property="og:image" content="https://abjitzala.github.io/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <header class="site-header">
+    <a class="site-name" href="index.html">Abhijit Zala</a>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Projects</a>
+      <a href="Abhijit_Zala_Resume.pdf">Resume</a>
+      <a href="mailto:abhijeetzala81@gmail.com">Contact</a>
+    </nav>
+  </header>
+  <main id="top" class="project-page">
+    <article>
+      <h1>Moment Shadow Mapping</h1>
+      <p class="tech">Independent project | C++, Direct3D 11 <span class="year">2023</span></p>
+      <div class="text">
+        <ul>
+          <li>Added soft shadows using moment shadow mapping and variance shadow mapping.</li>
+          <li>Used compute shaders to blur the moment shadow map with a Gaussian blur.</li>
+        </ul>
+        <p>Aliasing is clearly visible with the unblurred shadow map and disappears once the blur is on.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/moment-shadow-mapping/01.webp" alt="Soft shadows from many spheres on a tiled floor" width="1600" height="875" loading="lazy" decoding="async"><figcaption>Soft shadows from many spheres on a tiled floor</figcaption></figure>
+        <figure><img src="img/moment-shadow-mapping/02.webp" alt="Another view of the scene with moment shadow mapping" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Another view of the scene with moment shadow mapping</figcaption></figure>
+        <figure><img src="img/moment-shadow-mapping/03.webp" alt="Shadows with the moment shadow map blur turned on" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Blur on</figcaption></figure>
+        <figure><img src="img/moment-shadow-mapping/04.webp" alt="Shadows with the moment shadow map blur turned off, showing aliasing" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Blur off</figcaption></figure>
+        <figure><img src="img/moment-shadow-mapping/05.webp" alt="Blurred moment map" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Blurred moment map</figcaption></figure>
+        <figure><img src="img/moment-shadow-mapping/06.webp" alt="Unblurred (original) moment map" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Unblurred (original) moment map</figcaption></figure>
+      </div>
+    </article>
+    <section class="more" aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+      <div class="grid">
+      <a class="card" href="deferred-shading.html">
+        <span class="thumb"><img src="img/thumbs/deferred-shading.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Deferred Shading <span class="year">2023</span></span>
+        </span>
+      </a>
+      <a class="card" href="real-time-ray-tracing-vulkan.html">
+        <span class="thumb"><img src="img/thumbs/real-time-ray-tracing-vulkan.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Real-Time Ray Tracing (Vulkan) <span class="year">2022</span></span>
+        </span>
+      </a>
+      <a class="card" href="bmgwcisiazif-2d-zombie-shooter.html">
+        <span class="thumb"><img src="img/thumbs/bmgwcisiazif-2d-zombie-shooter.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Bike Mechanic Gone Wrong (2D Zombie Survival) <span class="year">2022</span></span>
+        </span>
+      </a>
+      </div>
+      <p class="back"><a href="index.html#projects">&larr; All projects</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Abhijit Zala</span>
+    <a href="#top">&uarr; Back to top</a>
+  </footer>
+</body>
+</html>

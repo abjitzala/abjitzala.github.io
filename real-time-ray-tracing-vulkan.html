@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-Time Ray Tracing (Vulkan) | Abhijit Zala</title>
+  <meta name="description" content="A real-time path tracer with importance sampling, à-trous denoising and temporal accumulation.">
+  <link rel="canonical" href="https://abjitzala.github.io/real-time-ray-tracing-vulkan.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abhijit Zala">
+  <meta property="og:title" content="Real-Time Ray Tracing (Vulkan) | Abhijit Zala">
+  <meta property="og:description" content="A real-time path tracer with importance sampling, à-trous denoising and temporal accumulation.">
+  <meta property="og:url" content="https://abjitzala.github.io/real-time-ray-tracing-vulkan.html">
+  <meta property="og:image" content="https://abjitzala.github.io/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <header class="site-header">
+    <a class="site-name" href="index.html">Abhijit Zala</a>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Projects</a>
+      <a href="Abhijit_Zala_Resume.pdf">Resume</a>
+      <a href="mailto:abhijeetzala81@gmail.com">Contact</a>
+    </nav>
+  </header>
+  <main id="top" class="project-page">
+    <article>
+      <h1>Real-Time Ray Tracing (Vulkan)</h1>
+      <p class="tech">Independent project | C++, Vulkan <span class="year">2022</span></p>
+      <div class="text">
+        <p>A real-time ray tracer built in a course-provided C++ and Vulkan framework.</p>
+        <ul>
+          <li>Implemented Monte Carlo path tracing with importance sampling to speed up convergence.</li>
+          <li>Denoised the ray-traced image with an edge-avoiding à-trous filter.</li>
+          <li>Implemented temporal accumulation, using previous-frame color, normal and depth to reuse samples across frames.</li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/real-time-ray-tracing-vulkan/01.webp" alt="Living room rendered with the scanline algorithm" width="1284" height="816" loading="lazy" decoding="async"><figcaption>Scanline (rasterized) rendering</figcaption></figure>
+        <figure><img src="img/real-time-ray-tracing-vulkan/02.webp" alt="Living room path traced, with visible noise" width="1284" height="816" loading="lazy" decoding="async"><figcaption>Ray tracer mode: path-traced rendering</figcaption></figure>
+        <figure><img src="img/real-time-ray-tracing-vulkan/03.webp" alt="Close view of the path-traced room with denoising off, showing grainy noise" width="1284" height="816" loading="lazy" decoding="async"><figcaption>Ray tracer mode, denoising off</figcaption></figure>
+        <figure><img src="img/real-time-ray-tracing-vulkan/04.webp" alt="The same view with denoising on, showing smooth surfaces" width="1284" height="816" loading="lazy" decoding="async"><figcaption>Ray tracer mode, denoising on</figcaption></figure>
+      </div>
+    </article>
+    <section class="more" aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+      <div class="grid">
+      <a class="card" href="bmgwcisiazif-2d-zombie-shooter.html">
+        <span class="thumb"><img src="img/thumbs/bmgwcisiazif-2d-zombie-shooter.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Bike Mechanic Gone Wrong (2D Zombie Survival) <span class="year">2022</span></span>
+        </span>
+      </a>
+      <a class="card" href="inverse-kinematics.html">
+        <span class="thumb"><img src="img/thumbs/inverse-kinematics.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Inverse Kinematics <span class="year">2022</span></span>
+        </span>
+      </a>
+      <a class="card" href="skeleton-animation-path-following.html">
+        <span class="thumb"><img src="img/thumbs/skeleton-animation-path-following.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="card-text">
+          <span class="caption">Skeletal Animation &amp; Path Following <span class="year">2022</span></span>
+        </span>
+      </a>
+      </div>
+      <p class="back"><a href="index.html#projects">&larr; All projects</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Abhijit Zala</span>
+    <a href="#top">&uarr; Back to top</a>
+  </footer>
+</body>
+</html>
