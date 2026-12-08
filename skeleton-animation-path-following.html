@@ -6,7 +6,6 @@
   <title>Skeletal Animation &amp; Path Following | Abhijit Zala</title>
   <meta name="description" content="Skeletal animation and skinning with constant-speed path following along a curve.">
   <link rel="canonical" href="https://abjitzala.github.io/skeleton-animation-path-following.html">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Abhijit Zala">
   <meta property="og:title" content="Skeletal Animation &amp; Path Following | Abhijit Zala">
@@ -16,6 +15,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="">
@@ -30,8 +30,8 @@
   <main id="top" class="project-page">
     <article>
       <h1>Skeletal Animation &amp; Path Following</h1>
-      <p class="tech">Independent project | C++, Direct3D 11 <span class="year">2022</span></p>
-      <div class="hero-video"><figure class="embed"><iframe src="https://www.youtube-nocookie.com/embed/lMXpr1VzCWc" title="Skeletal Animation &amp; Path Following video" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></figure></div>
+      <p class="tech">Solo project | C++, Direct3D 11 <span class="year">2022</span></p>
+      <div class="hero-video"><figure class="embed"><a class="yt" href="https://www.youtube.com/watch?v=lMXpr1VzCWc" data-id="lMXpr1VzCWc" aria-label="Play video: Skeletal Animation &amp; Path Following"><img src="https://i.ytimg.com/vi/lMXpr1VzCWc/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="play" aria-hidden="true"></span></a></figure></div>
       <div class="text">
         <p>Implemented skeletal animation and skinning (up to 96 bones). An animated model walks along a curved path at a constant speed and with the correct orientation.</p>
         <p>An ease-in/ease-out distance-time function is used for path following and animation at the beginning and end of the path.</p>
@@ -42,7 +42,7 @@
       <h2 id="more-title">More projects</h2>
       <div class="grid">
       <a class="card" href="cloth-simulation.html">
-        <span class="thumb"><img src="img/thumbs/cloth-simulation.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></span>
+        <span class="thumb"><img src="img/thumbs/cloth-simulation.webp" alt="" width="732" height="549" loading="lazy" decoding="async"></span>
         <span class="card-text">
           <span class="caption">Cloth Simulation <span class="year">2022</span></span>
         </span>
@@ -54,7 +54,7 @@
         </span>
       </a>
       <a class="card" href="minecraft-vibrant-visuals.html">
-        <span class="thumb"><img src="img/thumbs/minecraft-vibrant-visuals.webp" alt="" width="960" height="540" style="object-position: left center" loading="lazy" decoding="async"></span>
+        <span class="thumb"><img src="img/thumbs/minecraft-vibrant-visuals.webp" alt="" width="755" height="425" style="object-position: left center" loading="lazy" decoding="async"></span>
         <span class="card-text">
           <span class="caption">Minecraft: Vibrant Visuals <span class="year">2025</span></span>
         </span>
@@ -64,8 +64,26 @@
     </section>
   </main>
   <footer class="site-footer">
-    <span>&copy; 2026 Abhijit Zala</span>
+    <span>&copy; Abhijit Zala</span>
+    <a href="mailto:abhijeetzala81@gmail.com">abhijeetzala81@gmail.com</a>
     <a href="#top">&uarr; Back to top</a>
   </footer>
+  <script>
+    document.querySelectorAll("a.yt").forEach(function (link) {
+      var id = link.dataset.id, poster = link.querySelector("img"), hi = new Image();
+      hi.onload = function () { if (hi.naturalWidth > 120) { poster.src = hi.src; poster.hidden = false; } };
+      hi.src = "https://i.ytimg.com/vi/" + id + "/maxresdefault.jpg";
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+        frame.title = link.getAttribute("aria-label").replace("Play video: ", "") + " video";
+        frame.allow = "autoplay; fullscreen; picture-in-picture";
+        frame.allowFullscreen = true;
+        link.replaceWith(frame);
+        frame.focus();
+      });
+    });
+  </script>
 </body>
 </html>

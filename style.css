@@ -125,6 +125,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .card.featured .thumb { aspect-ratio: 16 / 9; }
 .card.featured .caption { font-size: 1.35rem; font-weight: 600; margin-top: 0; }
 .card.featured .blurb { display: block; color: var(--muted); margin-top: 0.5rem; }
+.card .eyebrow {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+}
 
 /* ---------- Project page ---------- */
 .project-page { max-width: var(--max); margin: 0 auto; padding: 1rem var(--pad) 3rem; }
@@ -146,16 +155,48 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /* Videos and screenshots */
 .embed { margin: 0; aspect-ratio: 16 / 9; background: #000; }
 .embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+.embed .yt { position: relative; display: block; width: 100%; height: 100%; background: #000; }
+.embed .yt img { width: 100%; height: 100%; object-fit: cover; }
+.embed .yt img[hidden] { display: none; }
+.embed .play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 68px;
+  height: 48px;
+  margin: -24px 0 0 -34px;
+  border-radius: 12px;
+  background: rgba(20, 20, 20, 0.8);
+  transition: background 0.15s, transform 0.15s;
+}
+.embed .play::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -10px 0 0 -6px;
+  border-style: solid;
+  border-width: 10px 0 10px 17px;
+  border-color: transparent transparent transparent #fff;
+}
+.embed .yt:hover .play, .embed .yt:focus-visible .play { background: rgba(0, 0, 0, 0.95); transform: scale(1.06); }
 
 .gallery { display: grid; gap: 2rem; margin-top: 2.5rem; }
 .gallery figure { margin: 0; }
 .gallery img { width: 100%; background: var(--line); }
 figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem; }
+.gallery-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 
 .more { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .more h2 { font-size: 1.1rem; margin: 0 0 1.25rem; }
 .back { margin: 2rem 0 0; color: var(--muted); }
 .back a:hover { color: var(--text); }
+
+/* ---------- 404 ---------- */
+.not-found { max-width: 820px; margin: 0 auto; padding: 3rem var(--pad) 4rem; }
+.not-found h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); margin: 0 0 0.75rem; }
+.not-found p { color: var(--muted); margin: 0; }
+.not-found .links { color: var(--text); margin-top: 1.5rem; }
 
 /* ---------- Footer ---------- */
 .site-footer {
@@ -176,6 +217,7 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem; }
 
 @media (max-width: 560px) {
   .grid { grid-template-columns: 1fr; }
+  .gallery-row { grid-template-columns: 1fr; gap: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
